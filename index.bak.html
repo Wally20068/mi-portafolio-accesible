@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio — Adrian Bravo</title>
+  <meta name="description" content="Portafolio personal accesible con biografía, proyectos y contacto." />
+  <!-- Favicon embebido (evita 404) -->
+  <link rel="icon" href='data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="%23111827"/><circle cx="32" cy="24" r="12" fill="%2322d3ee"/><rect x="16" y="36" width="32" height="16" rx="8" fill="%23a78bfa"/></svg>' />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header" role="banner">
+    <div class="brand">
+      <button id="menuButton" class="menu-button" aria-expanded="false" aria-controls="siteNav" aria-label="Abrir menú de navegación"></button>
+      <a href="#" class="logo" aria-label="Inicio">Adrian Bravo</a>
+    </div>
+    <nav id="siteNav" class="site-nav" aria-label="Navegación principal">
+      <ul role="list">
+        <li><a href="#presentacion" aria-current="page">Presentación</a></li>
+        <li><a href="#experiencia">Experiencia/Portafolio</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" class="site-main" role="main">
+    <section id="presentacion" class="section intro" aria-labelledby="titulo-presentacion">
+      <div class="intro-grid">
+        <div class="intro-media">
+          <img
+            src='data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="%2322d3ee"/><stop offset="1" stop-color="%23a78bfa"/></linearGradient></defs><rect width="320" height="320" fill="%23111827"/><circle cx="160" cy="110" r="60" fill="url(%23g)"/><rect x="70" y="185" width="180" height="90" rx="45" fill="url(%23g)"/></svg>'
+            alt="Imagen de perfil de ejemplo (silhueta sobre gradiente)"
+            width="320" height="320" loading="lazy"
+          />
+        </div>
+        <div class="intro-text">
+          <h1 id="titulo-presentacion">¡Hola! Soy <span class="accent">Adrian Bravo</span></h1>
+          <p>Desarrollador(a) web con enfoque en accesibilidad, rendimiento y buen diseño. Creo interfaces claras y usables aplicando estándares web.</p>
+          <ul class="badges" role="list">
+            <li>HTML5</li><li>CSS Grid/Flexbox</li><li>JavaScript</li><li>UX/UI</li>
+          </ul>
+          <a class="btn" href="#contacto">Hablemos</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="section portfolio" aria-labelledby="titulo-experiencia">
+      <h2 id="titulo-experiencia">Experiencia / Portafolio</h2>
+      <div class="cards" role="list">
+        <article class="card" role="article" aria-labelledby="p1-title">
+          <div class="card-media" role="img" aria-label="Proyecto 1 - Sitio responsivo con accesibilidad"></div>
+          <div class="card-body">
+            <h3 id="p1-title">Proyecto 1: Sitio accesible</h3>
+            <p>Sitio con navegación por teclado, alto contraste y etiquetas ARIA básicas.</p>
+            <a class="btn-secondary" href="#" aria-label="Ver detalles del Proyecto 1">Ver más</a>
+          </div>
+        </article>
+        <article class="card" role="article" aria-labelledby="p2-title">
+          <div class="card-media" role="img" aria-label="Proyecto 2 - Dashboard con CSS Grid"></div>
+          <div class="card-body">
+            <h3 id="p2-title">Proyecto 2: Dashboard Grid</h3>
+            <p>Layout complejo con CSS Grid, tarjetas y estados de foco/hover coherentes.</p>
+            <a class="btn-secondary" href="#" aria-label="Ver detalles del Proyecto 2">Ver más</a>
+          </div>
+        </article>
+        <article class="card" role="article" aria-labelledby="p3-title">
+          <div class="card-media" role="img" aria-label="Proyecto 3 - Portafolio minimalista"></div>
+          <div class="card-body">
+            <h3 id="p3-title">Proyecto 3: Portafolio minimal</h3>
+            <p>Tipografía jerárquica, espaciados consistentes y feedback visual.</p>
+            <a class="btn-secondary" href="#" aria-label="Ver detalles del Proyecto 3">Ver más</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact" aria-labelledby="titulo-contacto">
+      <h2 id="titulo-contacto">Contacto</h2>
+      <p>Puedes escribirme a <a href="mailto:adrian.brao@est.ucacue.edu.ec">adrian.brao@est.ucacue.edu.ec</a> o en redes:</p>
+      <ul class="social" role="list">
+        <li><a href="#" aria-label="Visitar mi perfil de LinkedIn">LinkedIn</a></li>
+        <li><a href="#" aria-label="Visitar mi perfil de GitHub">GitHub</a></li>
+        <li><a href="#" aria-label="Visitar mi perfil de Instagram">Instagram</a></li>
+      </ul>
+
+      <form class="contact-form" aria-describedby="ayuda-contacto">
+        <p id="ayuda-contacto" class="muted">Los campos marcados con * son obligatorios.</p>
+        <div class="form-field">
+          <label for="nombre">Nombre *</label>
+          <input id="nombre" name="nombre" type="text" required autocomplete="name" />
+        </div>
+        <div class="form-field">
+          <label for="correo">Correo *</label>
+          <input id="correo" name="correo" type="email" required autocomplete="email" />
+        </div>
+        <div class="form-field">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p> <span id="year"></span> Adrian Bravo. Hecho con buenas prácticas de accesibilidad.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
